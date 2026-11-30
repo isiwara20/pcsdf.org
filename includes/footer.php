@@ -34,6 +34,7 @@ require_once __DIR__ . '/config.php';
                 <ul class="footer-links">
                     <li><a href="<?= BASE_URL ?>/index.php">Home</a></li>
                     <li><a href="<?= BASE_URL ?>/about.php">About Us</a></li>
+                    <li><a href="<?= BASE_URL ?>/webinars.php">Webinars &amp; Conferences</a></li>
                     <li><a href="<?= BASE_URL ?>/contact.php">Call For Action / Journey</a></li>
                     <li><a href="<?= BASE_URL ?>/poems.php">Poems</a></li>
                     <li><a href="<?= BASE_URL ?>/disclaimer.php">Disclaimer</a></li>

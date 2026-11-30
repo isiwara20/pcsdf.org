@@ -84,6 +84,7 @@ if (!isset($page_title)) {
             <nav class="desktop-nav" aria-label="Main Navigation">
                 <a href="<?= BASE_URL ?>/index.php" class="nav-link <?= ($current_page == 'index.php') ? 'active' : '' ?>">Home</a>
                 <a href="<?= BASE_URL ?>/about.php" class="nav-link <?= ($current_page == 'about.php') ? 'active' : '' ?>">About Us</a>
+                <a href="<?= BASE_URL ?>/webinars.php" class="nav-link <?= ($current_page == 'webinars.php') ? 'active' : '' ?>">Webinars &amp; Conferences</a>
                 <a href="<?= BASE_URL ?>/contact.php" class="nav-link <?= ($current_page == 'contact.php') ? 'active' : '' ?>">Call For Action / Journey</a>
                 <a href="<?= BASE_URL ?>/poems.php" class="nav-link <?= ($current_page == 'poems.php') ? 'active' : '' ?>">Poems</a>
                 <a href="<?= BASE_URL ?>/disclaimer.php" class="nav-link <?= ($current_page == 'disclaimer.php') ? 'active' : '' ?>">Disclaimer</a>
@@ -119,6 +120,7 @@ if (!isset($page_title)) {
     <div class="mobile-nav-drawer" id="mobileNavDrawer">
         <a href="<?= BASE_URL ?>/index.php" class="nav-link <?= ($current_page == 'index.php') ? 'active' : '' ?>">Home</a>
         <a href="<?= BASE_URL ?>/about.php" class="nav-link <?= ($current_page == 'about.php') ? 'active' : '' ?>">About Us</a>
+        <a href="<?= BASE_URL ?>/webinars.php" class="nav-link <?= ($current_page == 'webinars.php') ? 'active' : '' ?>">Webinars &amp; Conferences</a>
         <a href="<?= BASE_URL ?>/contact.php" class="nav-link <?= ($current_page == 'contact.php') ? 'active' : '' ?>">Call For Action / Journey</a>
         <a href="<?= BASE_URL ?>/poems.php" class="nav-link <?= ($current_page == 'poems.php') ? 'active' : '' ?>">Poems</a>
         <a href="<?= BASE_URL ?>/disclaimer.php" class="nav-link <?= ($current_page == 'disclaimer.php') ? 'active' : '' ?>">Disclaimer</a>

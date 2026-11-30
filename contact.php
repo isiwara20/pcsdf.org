@@ -5,6 +5,15 @@ require_once __DIR__ . '/includes/header.php';
 $success_msg = null;
 $error_msg = null;
 
+$prefill_subject = '';
+if (!empty($_GET['topic']) && $_GET['topic'] === 'webinar-shokin-chauhan') {
+    $prefill_subject = 'Webinar Registration / Inquiry: Lt. General Shokin Chauhan Session';
+} elseif (!empty($_GET['topic']) && $_GET['topic'] === 'propose-webinar') {
+    $prefill_subject = 'Proposal for Member Webinar / Panel Session';
+} elseif (!empty($_GET['partner'])) {
+    $prefill_subject = 'Partnership Inquiry: ' . htmlspecialchars($_GET['partner']);
+}
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $full_name = trim($_POST['full_name'] ?? '');
     $email = trim($_POST['email'] ?? '');
@@ -180,11 +189,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             Engagement Track
                         </label>
                         <select name="track" style="width: 100%; padding: 0.65rem 0.85rem; border: 1px solid #D1D5DB; border-radius: 2px; font-size: 0.875rem; background: #FFFFFF; color: #000000;">
-                            <option value="Entity Partner Inquiry">Entity Partner Inquiry</option>
+                            <option value="Webinar & Conference Participation" <?= (isset($_GET['topic']) && strpos($_GET['topic'], 'webinar') !== false) ? 'selected' : '' ?>>Webinar &amp; Conference Participation</option>
+                            <option value="Entity Partner Inquiry" <?= (isset($_GET['partner'])) ? 'selected' : '' ?>>Entity Partner Inquiry</option>
                             <option value="Membership & Affiliation">Membership &amp; Affiliation</option>
                             <option value="Volunteer Track">Volunteer Track</option>
                             <option value="Sponsorship & Philanthropic Capital">Sponsorship &amp; Philanthropic Capital</option>
-                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="General Inquiry" <?= (!isset($_GET['topic']) && !isset($_GET['partner'])) ? 'selected' : '' ?>>General Inquiry</option>
                         </select>
                     </div>
                 </div>
@@ -193,7 +203,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <label style="display: block; font-size: 0.8rem; font-weight: 700; color: #000000; margin-bottom: 0.35rem;">
                         Subject *
                     </label>
-                    <input type="text" name="subject" required placeholder="Subject of your message" style="width: 100%; padding: 0.65rem 0.85rem; border: 1px solid #D1D5DB; border-radius: 2px; font-size: 0.875rem; background: #FFFFFF; color: #000000;">
+                    <input type="text" name="subject" value="<?= htmlspecialchars($_POST['subject'] ?? $prefill_subject) ?>" required placeholder="Subject of your message" style="width: 100%; padding: 0.65rem 0.85rem; border: 1px solid #D1D5DB; border-radius: 2px; font-size: 0.875rem; background: #FFFFFF; color: #000000;">
                 </div>
 
                 <div style="margin-bottom: 1.25rem;">
