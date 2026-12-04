@@ -9,36 +9,28 @@ require_once __DIR__ . '/includes/header.php';
 <section class="section" style="padding: 2.75rem 0 1.5rem 0; background: #FFFFFF;">
     <div class="container">
         <!-- Breadcrumb / Slogan -->
-        <div style="margin-bottom: 1.25rem;">
-            <span class="red-block-heading" style="font-size: 0.95rem; padding: 0.25rem 0.65rem;">
-                PCSDF &bull; Institutional Updates &amp; Introductions
-            </span>
-        </div>
-
         <h1 style="font-size: 2.15rem; font-weight: 800; color: #000000; font-family: var(--font-display); line-height: 1.25; margin-bottom: 0.85rem;">
-            Latest About Us, Incorporations, Vision, Mission, Patrons, Board Members, Advisors &amp; Entity Partners
+            Latest About Us, Incorporation’s, Vision, Mission and Core Objectives, Patrons, Board Members, Advisors, and Entity Partners
         </h1>
-
-        <p class="supporting-fact-text" style="font-size: 1.05rem; font-weight: 600; color: #000000; max-width: 950px; margin-bottom: 1rem;">
-            We are a network of networks that support all countries, ten dependent states and two non-voting UN countries &mdash; Vatican and Palestine.
-        </p>
-
-        <div style="background: #FEF2F2; border-left: 3px solid #B91C1C; padding: 0.85rem 1.15rem; margin-bottom: 2rem;">
-            <p style="font-size: 0.9rem; color: #000000; margin: 0; font-weight: 600;">
-                Official Social &amp; Verification Channels: Click on the official Facebook Network links below for all verified profiles, focal points, and institutional records.
-            </p>
-        </div>
     </div>
 </section>
 
 <!-- ==========================================================================
      VISION & MISSION (Shaded Boxes matching Quote Highlight, Pure Black Text)
      ========================================================================== -->
+<section class="section" id="incorporation" style="padding: 1.5rem 0 2rem 0; background: #FFFFFF; border-top: 1px solid #E5E7EB;">
+    <div class="container">
+        <h2 style="color:#000000; font-size:1.6rem;">Incorporation’s</h2>
+        <p style="color:#000000; max-width:900px; line-height:1.7;">The Peace-Led Climate-Friendly Sustainable Development Forum (PCSDF) is registered in Singapore as a Company Limited by Guarantee, incorporated on 24 December 2021.</p>
+        <p style="color:#000000; max-width:900px; line-height:1.7;">The Forum was established as a global platform and digital hub to foster dialogue, knowledge exchange, partnerships, and charitable initiatives advancing sustainable development and the United Nations Sustainable Development Goals (SDGs), alongside other international cooperation frameworks.</p>
+        <p style="color:#000000; max-width:900px; line-height:1.7;">From the beginning, PCSDF has brought together policymakers, researchers, civil society organizations, faith communities, Indigenous leaders, private sector actors, youth, and citizens committed to strengthening cooperation for sustainable and peaceful futures.</p>
+    </div>
+</section>
+
 <section class="section" style="padding: 1.5rem 0 2.5rem 0; background: #FAFAFA; border-top: 1px solid #E5E7EB; border-bottom: 1px solid #E5E7EB;">
     <div class="container">
         <div class="grid-2col" style="gap: 1.75rem;">
-            <!-- Vision in Shaded Box -->
-            <div class="shaded-box">
+            <div class="shaded-box" id="vision">
                 <span class="red-block-heading">Our Vision</span>
                 <p class="supporting-fact-text" style="margin-top: 0.85rem;">
                     Peace-led stewardship that fosters the flourishing and regeneration of interconnected systems &mdash; human and non-human &mdash; across societies, ecosystems, planetary boundaries, the shared global commons, and outer space as part of our broader cosmic commons.
@@ -49,8 +41,8 @@ require_once __DIR__ . '/includes/header.php';
             </div>
 
             <!-- Mission in Shaded Box -->
-            <div class="shaded-box">
-                <span class="red-block-heading">Our Mission</span>
+            <div class="shaded-box" id="mission">
+                <span class="red-block-heading">Mission and Core Objectives</span>
                 <p class="supporting-fact-text" style="margin-top: 0.85rem;">
                     The Peace-Led Climate-Friendly Sustainable Development Forum advances peace-led, faith- and Indigenous-inspired, climate-friendly, and regenerative approaches to sustainability and governance in response to the interconnected challenges of the global polycrisis.
                 </p>
@@ -123,18 +115,22 @@ require_once __DIR__ . '/includes/header.php';
         ];
         ?>
 
+        <?php
+        $board_photos = [
+            'Chaitri (Chai) N. Hapugalle' => BASE_URL . '/assets/images/people/chaitri-hapugalle.jpg',
+            'Saji Prelis' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_0314.jpeg',
+            'Paul Fraser Turner' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4318-725x1024.jpeg',
+            'Christoph Klein' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4262-3.jpeg',
+            'Thomas Wuchte' => BASE_URL . '/assets/images/people/thomas-wuchte.webp',
+        ];
+        ?>
         <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.25rem;">
             <?php foreach ($board_members as $m): ?>
                 <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-left: 3px solid #B91C1C; padding: 1.35rem; box-shadow: 0 1px 3px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between;">
                     <div>
-                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem;">
-                            <span style="font-size: 0.75rem; color: #B91C1C; font-weight: 700; background: #FEF2F2; border: 1px solid #FEE2E2; padding: 0.15rem 0.5rem; border-radius: 2px;">
-                                Verified Member
-                            </span>
-                            <span style="font-size: 0.72rem; color: #6B7280; font-weight: 600;">
-                                Board Governance
-                            </span>
-                        </div>
+                        <?php if (!empty($board_photos[$m['name']])): ?>
+                            <img src="<?= htmlspecialchars($board_photos[$m['name']]) ?>" alt="<?= htmlspecialchars($m['name']) ?>" style="width:120px; height:150px; object-fit:cover; object-position:top; display:block; margin-bottom:0.75rem; border:1px solid #E5E7EB; background:#FFFFFF;">
+                        <?php endif; ?>
                         <h3 style="font-size: 1.15rem; color: #000000; font-weight: 800; font-family: var(--font-display); margin-bottom: 0.25rem; line-height: 1.3;">
                             <?= htmlspecialchars($m['name']) ?>
                         </h3>
@@ -295,18 +291,30 @@ require_once __DIR__ . '/includes/header.php';
         ];
         ?>
 
+        <?php
+        $patron_photos = [
+            'Jean Ayoub' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_2132.jpeg',
+            'Dr. Otaviano Canuto' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_0277-5.jpeg',
+            'Katherine Marshall' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4512.jpeg',
+            'Dr. Frannie Léautier' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_0313.jpeg',
+            'Dr. Azza Karam' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4305.webp',
+            'Honourable Prasad Kariyawasam' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4310.jpeg',
+            'Honourable Mohieddine Ben Jemaa' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4329.png',
+            'Professor Milan Kranjc' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4319.jpeg',
+            'Lt. General Shokin Chauhan' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4255-2.jpeg',
+            'Dr. Juha Uitto' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_0310-2.png',
+            'Claire Hutchinson' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_4257-2.jpeg',
+            'Sanjay Rathee' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_0685-7-768x1024.jpeg',
+            'Gabe Gabrielle' => 'https://pcsdf.org/wp-content/uploads/2026/05/IMG_3094.jpeg',
+        ];
+        ?>
         <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.25rem;">
             <?php foreach ($patrons_list as $p): ?>
                 <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-left: 3px solid #B91C1C; padding: 1.35rem; box-shadow: 0 1px 3px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between;">
                     <div>
-                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem;">
-                            <span style="font-size: 0.75rem; color: #B91C1C; font-weight: 700; background: #FEF2F2; border: 1px solid #FEE2E2; padding: 0.15rem 0.5rem; border-radius: 2px;">
-                                Verified Patron
-                            </span>
-                            <span style="font-size: 0.72rem; color: #6B7280; font-weight: 600;">
-                                Global Counsel
-                            </span>
-                        </div>
+                        <?php if (!empty($patron_photos[$p['name']])): ?>
+                            <img src="<?= htmlspecialchars($patron_photos[$p['name']]) ?>" alt="<?= htmlspecialchars($p['name']) ?>" style="width:120px; height:150px; object-fit:cover; object-position:top; display:block; margin-bottom:0.75rem; border:1px solid #E5E7EB; background:#FFFFFF;">
+                        <?php endif; ?>
                         <h3 style="font-size: 1.15rem; color: #000000; font-weight: 800; font-family: var(--font-display); margin-bottom: 0.25rem; line-height: 1.3;">
                             <?= htmlspecialchars($p['name']) ?>
                         </h3>
@@ -339,6 +347,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- ==========================================================================
      SECTION 3: Entity Partners, Focal Points and Advisors
      ========================================================================== -->
+<div id="advisors"></div>
 <section class="section" id="partners" style="padding: 2.75rem 0; background: #FFFFFF; border-top: 1px solid #E5E7EB;">
     <div class="container">
         <div style="margin-bottom: 1.5rem; border-bottom: 2px solid #E5E7EB; padding-bottom: 1.25rem;">
@@ -393,9 +402,6 @@ require_once __DIR__ . '/includes/header.php';
                             <div style="background: #FEF2F2; border: 1px solid #FEE2E2; color: #B91C1C; font-weight: 800; font-size: 0.75rem; padding: 0.2rem 0.55rem; font-family: var(--font-display); letter-spacing: 0.05em; border-radius: 2px;">
                                 <?= htmlspecialchars($ent['abbr']) ?>
                             </div>
-                            <span style="font-size: 0.72rem; color: #6B7280; font-weight: 600;">
-                                Verified Partner
-                            </span>
                         </div>
 
                         <h3 style="font-size: 1.1rem; font-weight: 800; color: #000000; font-family: var(--font-display); margin-bottom: 0.4rem; line-height: 1.35;">

@@ -6,14 +6,8 @@ require_once __DIR__ . '/config.php';
         <div class="footer-top">
             <!-- Brand Column -->
             <div>
-                <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1rem;">
-                    <div style="height: 48px; width: auto; min-width: 90px; max-width: 130px; border-radius: 0; background: #FFF; padding: 3px 6px; display: flex; align-items: center; justify-content: center; border: 1px solid #D1D5DB;">
-                        <img src="<?= BASE_URL ?>/assets/images/pcsdf-logo.jpg" alt="PCSDF Dove Logo" style="height: 100%; width: 100%; object-fit: contain; border-radius: 0;">
-                    </div>
-                    <div>
-                        <div style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; background: #B91C1C; color: #FFFFFF; padding: 2px 8px; border-radius: 2px; letter-spacing: 0.04em; display: inline-block;">PC-SDF</div>
-                        <div style="font-size: 0.72rem; color: #B91C1C; font-weight: 700; margin-top: 3px;">Peace-Led Sustainable Development</div>
-                    </div>
+                <div style="margin-bottom: 1rem;">
+                    <img src="<?= BASE_URL ?>/assets/images/pcsdf-logo.jpg" alt="The Peace-Led Climate-Friendly Sustainable Development Forum" style="height: 72px; width: auto; max-width: 220px; object-fit: contain; background:#FFFFFF;">
                 </div>
                 <p class="footer-brand-desc">
                     World’s first peace-led, faith- and Indigenous-inspired constitutional framework for sustainability across all systems, all life, and all generations.
@@ -57,9 +51,9 @@ require_once __DIR__ . '/config.php';
             <div>
                 <h4 class="footer-heading">Contact &amp; Registration</h4>
                 <p style="font-size: 0.8rem; color: #111827; line-height: 1.5; margin-bottom: 0.65rem;">
-                    <strong>The Peace-Led Climate-Friendly Sustainable Development Forum</strong><br>
-                    <?= htmlspecialchars(LEGAL_REGISTRATION) ?><br>
-                    <?= htmlspecialchars(CONTACT_ADDRESS) ?>
+                    <?php foreach (CONTACT_ADDRESS_LINES as $line): ?>
+                        <?= htmlspecialchars($line) ?><br>
+                    <?php endforeach; ?>
                 </p>
                 <p style="font-size: 0.8rem; color: #374151; margin-bottom: 0.35rem;">
                     <strong>Direct Email Inquiries:</strong><br>
@@ -80,7 +74,7 @@ require_once __DIR__ . '/config.php';
         <!-- Footer Bottom Bar -->
         <div class="footer-bottom">
             <div>
-                &copy; <?= date('Y') ?> <strong>PC-SDF</strong>. All rights reserved. <a href="https://pcsdf.org" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600;">www.pcsdf.org</a>
+                &copy; <?= date('Y') ?> The Peace-Led Climate-Friendly Sustainable Development Forum. All rights reserved. <a href="https://pcsdf.org" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600;">www.pcsdf.org</a>
             </div>
             <div style="display: flex; gap: 1.25rem;">
                 <a href="<?= BASE_URL ?>/disclaimer.php">Disclaimer</a>

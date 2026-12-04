@@ -15,8 +15,14 @@ define('CONTACT_EMAIL', 'chapugalle@pcsdf.org');
 define('CONTACT_EMAILS_ALL', 'chapugalle@pcsdf.org, chaihapugalle@gmail.com, tpcsdf@gmail.com');
 define('CONTACT_PHONE', '+65 9724 0021');
 define('CONTACT_WHATSAPP_NOTE', 'Direct calls and WhatsApp communication');
-define('CONTACT_ADDRESS', 'Keong Saik Road, Chinatown, Singapore');
-define('LEGAL_REGISTRATION', 'Registered in Singapore as a Company Limited by Guarantee (Incorporated 24 December 2021)');
+define('CONTACT_ADDRESS_LINES', [
+    'The Peace-Led Climate Friendly Sustainable Development Forum Virtual Office',
+    '60 Paya Lebar Road',
+    '#06-28 Paya Lebar Square',
+    'Singapore 409051',
+]);
+define('CONTACT_ADDRESS', implode(', ', CONTACT_ADDRESS_LINES));
+define('LEGAL_REGISTRATION', 'Registered in Singapore as a Company Limited by Guarantee, incorporated on 24 December 2021');
 define('FOUNDER_NAME', 'Chaitri (Chai) N. Hapugalle');
 
 // Database Configuration (Default XAMPP credentials)

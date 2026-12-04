@@ -97,10 +97,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <div class="contact-journey-item">
                 <div class="contact-icon-frame" aria-hidden="true">&#128205;</div>
                 <div>
-                    <div class="contact-label-title">Headquarters &amp; Registered Location</div>
+                    <div class="contact-label-title">Virtual Office</div>
                     <div class="contact-value-text" style="font-weight: 600;">
-                        Keong Saik Road<br>
-                        Chinatown, Singapore
+                        <?php foreach (CONTACT_ADDRESS_LINES as $line): ?>
+                            <?= htmlspecialchars($line) ?><br>
+                        <?php endforeach; ?>
                     </div>
                 </div>
             </div>

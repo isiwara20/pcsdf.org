@@ -426,10 +426,10 @@ h6 {
 
 /* UNCURVED RECTANGULAR LOGO FRAME - NO CURVE! */
 .brand-logo-frame {
-  height: 52px;
+  height: 72px;
   width: auto;
-  min-width: 95px;
-  max-width: 140px;
+  min-width: 160px;
+  max-width: 240px;
   border-radius: 0 !important;
   /* ZERO CURVE */
   background: #FFFFFF;
@@ -515,6 +515,49 @@ h6 {
   color: var(--primary);
   border-bottom-color: var(--primary);
   background: transparent;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% - 2px);
+  left: 0;
+  min-width: 250px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-top: 3px solid #B91C1C;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  z-index: 30;
+  padding: 0.35rem 0;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+  display: block;
+}
+
+.nav-dropdown-menu a {
+  display: block;
+  padding: 0.5rem 0.9rem;
+  color: #000000;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.nav-dropdown-menu a:hover {
+  color: #B91C1C;
+  background: #FFFFFF;
+}
+
+.nav-sublink {
+  padding-left: 1.35rem !important;
+  font-size: 0.78rem !important;
+  font-weight: 600 !important;
 }
 
 /* Theme Segmented Switcher (Sharp Rectangular Geometry) */

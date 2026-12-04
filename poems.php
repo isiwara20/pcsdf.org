@@ -71,7 +71,7 @@ $poems = getPoems();
 
                 <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #E5E7EB; padding-top: 1rem; font-size: 0.75rem; color: #6B7280;">
                     <span>The Peace-Led Climate-Friendly Sustainable Development Forum</span>
-                    <span style="font-weight: 700; color: #B91C1C;">Singapore CLG &bull; Keong Saik Road</span>
+                    <span style="font-weight: 700; color: #B91C1C;">60 Paya Lebar Road, #06-28, Singapore 409051</span>
                 </div>
             </article>
         <?php endforeach; ?>

@@ -51,39 +51,30 @@ if (!isset($page_title)) {
 <!-- Top Scroll Progress Indicator -->
 <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
 
-<!-- Top Institutional Utility Bar -->
-<div class="top-status-bar">
-    <div class="container top-status-inner">
-        <div class="status-left">
-            <span class="status-reg-badge">Singapore CLG</span>
-            <span class="status-incorporated">Incorporated 24 Dec 2021 &bull; Keong Saik Road, Chinatown, Singapore</span>
-        </div>
-        <div class="status-right">
-            <span class="year-horse-pill">&bull;&nbsp;Year of the Horse &mdash; Inspiring Regeneration</span>
-            <a href="https://pcsdf.org" target="_blank" rel="noopener noreferrer" class="status-ext-link">Official Portal: pcsdf.org &nearr;</a>
-        </div>
-    </div>
-</div>
-
-<!-- Main Institutional Header (Red & Black Diplomatic Authority) -->
+<!-- Main header: logo only. No acronym, registration line, or address. -->
 <div class="header-wrapper">
     <header class="site-header">
         <div class="container header-inner">
-            <!-- Brand Logo Frame (Sharp Rectangular - No curve!) -->
-            <a href="<?= BASE_URL ?>/index.php" class="brand-wrapper" aria-label="PCSDF Home">
+            <a href="<?= BASE_URL ?>/index.php" class="brand-wrapper" aria-label="The Peace-Led Climate-Friendly Sustainable Development Forum">
                 <div class="brand-logo-frame">
-                    <img src="<?= BASE_URL ?>/assets/images/pcsdf-logo.jpg" alt="PCSDF Dove Logo" class="brand-logo-img">
-                </div>
-                <div class="brand-text-block">
-                    <span class="brand-acronym">PC-SDF</span>
-                    <span class="brand-subline">Peace-Led Climate-Friendly Forum</span>
+                    <img src="<?= BASE_URL ?>/assets/images/pcsdf-logo.jpg" alt="The Peace-Led Climate-Friendly Sustainable Development Forum" class="brand-logo-img">
                 </div>
             </a>
 
-            <!-- Desktop Nav Menu (Strictly following pcsdf.org menu logic) -->
             <nav class="desktop-nav" aria-label="Main Navigation">
                 <a href="<?= BASE_URL ?>/index.php" class="nav-link <?= ($current_page == 'index.php') ? 'active' : '' ?>">Home</a>
-                <a href="<?= BASE_URL ?>/about.php" class="nav-link <?= ($current_page == 'about.php') ? 'active' : '' ?>">About Us</a>
+                <div class="nav-dropdown">
+                    <a href="<?= BASE_URL ?>/about.php" class="nav-link <?= ($current_page == 'about.php') ? 'active' : '' ?>">About Us</a>
+                    <div class="nav-dropdown-menu" aria-label="About Us sections">
+                        <a href="<?= BASE_URL ?>/about.php#incorporation">Incorporation’s</a>
+                        <a href="<?= BASE_URL ?>/about.php#vision">Vision</a>
+                        <a href="<?= BASE_URL ?>/about.php#mission">Mission and Core Objectives</a>
+                        <a href="<?= BASE_URL ?>/about.php#patrons">Patrons</a>
+                        <a href="<?= BASE_URL ?>/about.php#board">Board Members</a>
+                        <a href="<?= BASE_URL ?>/about.php#advisors">Advisors</a>
+                        <a href="<?= BASE_URL ?>/about.php#partners">Entity Partners</a>
+                    </div>
+                </div>
                 <a href="<?= BASE_URL ?>/webinars.php" class="nav-link <?= ($current_page == 'webinars.php') ? 'active' : '' ?>">Webinars &amp; Conferences</a>
                 <a href="<?= BASE_URL ?>/contact.php" class="nav-link <?= ($current_page == 'contact.php') ? 'active' : '' ?>">Call For Action / Journey</a>
                 <a href="<?= BASE_URL ?>/poems.php" class="nav-link <?= ($current_page == 'poems.php') ? 'active' : '' ?>">Poems</a>
@@ -120,6 +111,13 @@ if (!isset($page_title)) {
     <div class="mobile-nav-drawer" id="mobileNavDrawer">
         <a href="<?= BASE_URL ?>/index.php" class="nav-link <?= ($current_page == 'index.php') ? 'active' : '' ?>">Home</a>
         <a href="<?= BASE_URL ?>/about.php" class="nav-link <?= ($current_page == 'about.php') ? 'active' : '' ?>">About Us</a>
+        <a href="<?= BASE_URL ?>/about.php#incorporation" class="nav-link nav-sublink">Incorporation’s</a>
+        <a href="<?= BASE_URL ?>/about.php#vision" class="nav-link nav-sublink">Vision</a>
+        <a href="<?= BASE_URL ?>/about.php#mission" class="nav-link nav-sublink">Mission and Core Objectives</a>
+        <a href="<?= BASE_URL ?>/about.php#patrons" class="nav-link nav-sublink">Patrons</a>
+        <a href="<?= BASE_URL ?>/about.php#board" class="nav-link nav-sublink">Board Members</a>
+        <a href="<?= BASE_URL ?>/about.php#advisors" class="nav-link nav-sublink">Advisors</a>
+        <a href="<?= BASE_URL ?>/about.php#partners" class="nav-link nav-sublink">Entity Partners</a>
         <a href="<?= BASE_URL ?>/webinars.php" class="nav-link <?= ($current_page == 'webinars.php') ? 'active' : '' ?>">Webinars &amp; Conferences</a>
         <a href="<?= BASE_URL ?>/contact.php" class="nav-link <?= ($current_page == 'contact.php') ? 'active' : '' ?>">Call For Action / Journey</a>
         <a href="<?= BASE_URL ?>/poems.php" class="nav-link <?= ($current_page == 'poems.php') ? 'active' : '' ?>">Poems</a>
