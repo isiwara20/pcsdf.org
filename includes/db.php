@@ -73,54 +73,21 @@ class Database {
 // -------------------------------------------------------------
 
 function getBoardMembers(): array {
+    // Canonical directory data lives in includes/data.php (photos + LinkedIn).
     global $DEFAULT_BOARD;
-    $pdo = Database::connect();
-    if ($pdo) {
-        try {
-            $stmt = $pdo->query("SELECT * FROM board_members ORDER BY display_order ASC, id ASC");
-            $rows = $stmt->fetchAll();
-            if (!empty($rows)) {
-                return $rows;
-            }
-        } catch (Exception $e) {
-            // fallback
-        }
-    }
-    return $DEFAULT_BOARD;
+    return $DEFAULT_BOARD ?? [];
 }
 
 function getPatrons(): array {
+    // Canonical directory data lives in includes/data.php (photos + LinkedIn).
     global $DEFAULT_PATRONS;
-    $pdo = Database::connect();
-    if ($pdo) {
-        try {
-            $stmt = $pdo->query("SELECT * FROM patrons ORDER BY display_order ASC, id ASC");
-            $rows = $stmt->fetchAll();
-            if (!empty($rows)) {
-                return $rows;
-            }
-        } catch (Exception $e) {
-            // fallback
-        }
-    }
-    return $DEFAULT_PATRONS;
+    return $DEFAULT_PATRONS ?? [];
 }
 
 function getEntityPartners(): array {
+    // Canonical directory data lives in includes/data.php (logos + focal points).
     global $DEFAULT_ENTITY_PARTNERS;
-    $pdo = Database::connect();
-    if ($pdo) {
-        try {
-            $stmt = $pdo->query("SELECT * FROM entity_partners ORDER BY display_order ASC, id ASC");
-            $rows = $stmt->fetchAll();
-            if (!empty($rows)) {
-                return $rows;
-            }
-        } catch (Exception $e) {
-            // fallback
-        }
-    }
-    return $DEFAULT_ENTITY_PARTNERS;
+    return $DEFAULT_ENTITY_PARTNERS ?? [];
 }
 
 function getPeaceAccords(): array {

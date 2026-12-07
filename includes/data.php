@@ -10,105 +10,119 @@ $DEFAULT_BOARD = [
         'name' => 'Chaitri (Chai) N. Hapugalle',
         'role' => 'Founder & Board Director',
         'bio' => 'Architect of the PFICF-RSSDF framework. Leading the planetary, intergenerational stewardship agenda linking local communities, human rights, and the global and cosmic commons.',
-        'image' => 'assets/images/people/chaitri-hapugalle.jpg',
-        'linkedin' => 'https://www.linkedin.com/in/chaitri-hapugalle'
+        'image' => '',
+        'linkedin' => 'https://www.linkedin.com/in/chaitri-hapugalle',
+        'website' => 'https://pcsdf.org'
     ],
     [
         'id' => 2,
-        'name' => 'Saji Prelis',
-        'role' => 'Board Director',
-        'bio' => 'International leader in youth peacebuilding, violent conflict mitigation, and civic transformation across multilateral frameworks.',
-        'image' => 'assets/images/people/IMG_0314.jpeg',
-        'linkedin' => 'https://www.linkedin.com/in/sajiprelis'
+        'name' => 'Dr. Nandasiri Jasenthuliyana',
+        'role' => 'Board Member',
+        'bio' => 'Distinguished authority on international space law and outer space policy; longstanding United Nations leadership on the peaceful uses of outer space.',
+        'image' => 'assets/images/people/nandasiri-jasenthuliyana.png',
+        'linkedin' => 'https://www.linkedin.com/in/nandasiri-jasentuliyana',
+        'website' => null
     ],
     [
         'id' => 3,
-        'name' => 'Paul Fraser Turner',
-        'role' => 'Board Director & Technical Advisor',
+        'name' => 'Paul Turner',
+        'role' => 'Board Member',
         'bio' => 'Senior strategist with The Fund for Peace (FFP). Expert in fragile states indices, peace accords, and systemic human security tracking.',
-        'image' => 'assets/images/people/IMG_4318-725x1024.jpeg',
-        'linkedin' => 'https://www.linkedin.com/in/paul-turner-ffp'
+        'image' => 'assets/images/people/paul-turner.png',
+        'linkedin' => 'https://www.linkedin.com/in/paul-turner-ffp',
+        'website' => 'https://fundforpeace.org'
     ],
     [
         'id' => 4,
-        'name' => 'Christoph Klein',
-        'role' => 'Board Director & Technical Advisor',
-        'bio' => 'Managing Partner at ESG Portfolio Management. Pioneer in regenerative finance, green bond verification, and intergenerational capital allocation.',
-        'image' => 'assets/images/people/IMG_4262-3.jpeg',
-        'linkedin' => 'https://www.linkedin.com/in/christoph-klein-esg'
+        'name' => 'Saji Prelis',
+        'role' => 'Deputy Co-Chair',
+        'bio' => 'International leader in youth peacebuilding, violent conflict mitigation, and civic transformation across multilateral frameworks.',
+        'image' => 'assets/images/people/saji-prelis.png',
+        'linkedin' => 'https://www.linkedin.com/in/sajiprelis',
+        'website' => null
     ],
     [
         'id' => 5,
+        'name' => 'Christoph Klein',
+        'role' => 'Board Member',
+        'bio' => 'Managing Partner at ESG Portfolio Management. Pioneer in regenerative finance, green bond verification, and intergenerational capital allocation.',
+        'image' => 'assets/images/people/christoph-klein.png',
+        'linkedin' => 'https://www.linkedin.com/in/christoph-klein-esg',
+        'website' => 'https://esg-pm.com'
+    ],
+    [
+        'id' => 6,
         'name' => 'Thomas Wuchte',
-        'role' => 'Board Director & Technical Advisor',
+        'role' => 'Board Member',
         'bio' => 'Executive Director of the Center for Multilateral Leadership. Decades of diplomatic leadership in transnational security and multilateral institution-building.',
-        'image' => 'assets/images/people/thomas-wuchte.webp',
-        'linkedin' => 'https://www.linkedin.com/in/thomas-wuchte'
+        'image' => 'assets/images/people/thomas-wuchte.png',
+        'linkedin' => 'https://www.linkedin.com/in/thomas-wuchte',
+        'website' => null
     ]
 ];
 
 $DEFAULT_PATRONS = [
     [
         'id' => 1,
-        'name' => 'Jean Ayoub',
-        'title_role' => 'Patron and Senior Advisor',
-        'bio' => 'Recognised for foundational contributions to PCSDF and distinguished international diplomacy. Served 17 years as Secretary-General and CEO of International Social Service (ISS), with global networks across 120+ countries.',
-        'image' => 'assets/images/people/IMG_2132.jpeg',
-        'linkedin' => 'https://ch.linkedin.com/in/jeanayoub',
-        'is_featured' => true
-    ],
-    [
-        'id' => 2,
         'name' => 'Dr. Otaviano Canuto',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'Former Vice President and Executive Director at the World Bank; Senior Fellow at the Policy Center for the New South.',
-        'image' => 'assets/images/people/IMG_0277-5.jpeg',
+        'image' => 'assets/images/people/otaviano-canuto.jpg',
         'linkedin' => 'https://www.linkedin.com/in/otaviano-canuto',
         'is_featured' => false
     ],
     [
-        'id' => 3,
+        'id' => 2,
         'name' => 'Katherine Marshall',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'Senior Fellow at Georgetown University’s Berkley Center for Religion, Peace, and World Affairs; leading expert on faith, development, and ethics.',
-        'image' => 'assets/images/people/IMG_4512.jpeg',
+        'image' => 'assets/images/people/katherine-marshall.png',
         'linkedin' => 'https://www.linkedin.com/in/katherine-marshall-georgetown',
         'is_featured' => false
     ],
     [
-        'id' => 4,
-        'name' => 'Dr. Frannie Léautier',
+        'id' => 3,
+        'name' => 'Dr. Frannie Leutier',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'CEO of SouthBridge Investments; former Senior Vice President at African Development Bank and former Vice President at World Bank.',
-        'image' => 'assets/images/people/IMG_0313.jpeg',
+        'image' => 'assets/images/people/frannie-leutier.png',
         'linkedin' => 'https://www.linkedin.com/in/frannie-leautier',
         'is_featured' => false
     ],
     [
-        'id' => 5,
+        'id' => 4,
         'name' => 'Dr. Azza Karam',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'President and CEO of Lead Integrity; former Secretary General of Religions for Peace; expert on interfaith multilateralism and gender justice.',
-        'image' => 'assets/images/people/IMG_4305.webp',
+        'image' => 'assets/images/people/azza-karam.png',
         'linkedin' => 'https://www.linkedin.com/in/azza-karam',
         'is_featured' => false
     ],
     [
-        'id' => 6,
+        'id' => 5,
         'name' => 'Honourable Prasad Kariyawasam',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'Former Foreign Secretary of Sri Lanka; former Ambassador to the United States and High Commissioner to India; veteran multilateral diplomat.',
-        'image' => 'assets/images/people/IMG_4310.jpeg',
+        'image' => 'assets/images/people/prasad-kariyawasam.png',
         'linkedin' => 'https://www.linkedin.com/in/prasad-kariyawasam',
         'is_featured' => false
     ],
     [
-        'id' => 7,
-        'name' => 'Honourable Mohieddine Ben Jemaa',
+        'id' => 6,
+        'name' => 'Jean Ayoub',
         'title_role' => 'Patron and Senior Advisor',
-        'bio' => 'Eminent diplomat, multilateral negotiator, and champion of sustainable regional governance and cross-continental partnerships.',
-        'image' => 'assets/images/people/IMG_4329.png',
-        'linkedin' => 'https://www.linkedin.com/in/mohieddine-ben-jemaa',
+        'bio' => 'Recognised for foundational contributions to PCSDF and distinguished international diplomacy. Served 17 years as Secretary-General and CEO of International Social Service (ISS), with global networks across 120+ countries.',
+        'image' => 'assets/images/people/jean-ayoub.png',
+        'linkedin' => 'https://ch.linkedin.com/in/jeanayoub',
+        'is_featured' => true
+    ],
+    [
+        'id' => 7,
+        'name' => 'Claire Hutchinson',
+        'title_role' => 'Patron and Senior Advisor',
+        'bio' => 'Former NATO Secretary General’s Special Representative for Women, Peace and Security; international authority on gender-responsive security.',
+        'image' => 'assets/images/people/claire-hutchinson.png',
+        'linkedin' => 'https://www.linkedin.com/in/claire-hutchinson-wps',
         'is_featured' => false
     ],
     [
@@ -116,55 +130,55 @@ $DEFAULT_PATRONS = [
         'name' => 'Professor Milan Kranjc',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'Scholar of systemic leadership, crisis dynamics, and organizational psychology; pioneer in organic personal and institutional transformation.',
-        'image' => 'assets/images/people/IMG_4319.jpeg',
+        'image' => 'assets/images/people/milan-kranjc.png',
         'linkedin' => 'https://www.linkedin.com/in/milankranjc',
         'is_featured' => false
     ],
     [
         'id' => 9,
-        'name' => 'Lt. General Shokin Chauhan',
-        'title_role' => 'Patron and Senior Advisor',
-        'bio' => 'Distinguished military commander, former Chairman of the Ceasefire Monitoring Group, and specialist in strategic defense and conflict resolution.',
-        'image' => 'assets/images/people/IMG_4255-2.jpeg',
-        'linkedin' => 'https://www.linkedin.com/in/shokinchauhan',
-        'is_featured' => false
-    ],
-    [
-        'id' => 10,
         'name' => 'Dr. Juha Uitto',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'Former Director of the Independent Evaluation Office of the Global Environment Facility (GEF); global authority on environmental evaluation and resilience.',
-        'image' => 'assets/images/people/IMG_0310-2.png',
+        'image' => 'assets/images/people/juha-uitto.png',
         'linkedin' => 'https://www.linkedin.com/in/juhauitto',
         'is_featured' => false
     ],
     [
-        'id' => 11,
-        'name' => 'Claire Hutchinson',
+        'id' => 10,
+        'name' => 'Lt. General Shokin Chauhan',
         'title_role' => 'Patron and Senior Advisor',
-        'bio' => 'Former NATO Secretary General’s Special Representative for Women, Peace and Security; international authority on gender-responsive security.',
-        'image' => 'assets/images/people/IMG_4257-2.jpeg',
-        'linkedin' => 'https://www.linkedin.com/in/claire-hutchinson-wps',
+        'bio' => 'Distinguished military commander, former Chairman of the Ceasefire Monitoring Group, and specialist in strategic defense and conflict resolution.',
+        'image' => 'assets/images/people/shokin-chauhan.png',
+        'linkedin' => 'https://www.linkedin.com/in/lt-general-shokin-chauhan-pvsm-avsm-ysm-sm-vsm-phd-6a1b6964',
         'is_featured' => false
     ],
     [
-        'id' => 12,
+        'id' => 11,
         'name' => 'Gabe Gabrielle',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'Former NASA Engineer, Director, and inspirational global speaker on STEM, planetary stewardship, and science-led future horizons.',
-        'image' => 'assets/images/people/IMG_3094.jpeg',
+        'image' => 'assets/images/people/gabe-gabrielle.png',
         'linkedin' => 'https://www.linkedin.com/in/gabegabrielle',
         'is_featured' => false
     ],
     [
-        'id' => 13,
+        'id' => 12,
         'name' => 'Sanjay Rathee',
         'title_role' => 'Patron and Senior Advisor',
         'bio' => 'Founder of Space Development Nexus (SDNx); leader in space sustainability treaties, orbital commons preservation, and Earth-to-orbit governance.',
-        'image' => 'assets/images/people/IMG_0685-7-768x1024.jpeg',
-        'linkedin' => 'https://www.linkedin.com/in/sanjayrathee',
+        'image' => 'assets/images/people/sanjay-rathee.png',
+        'linkedin' => 'https://www.linkedin.com/in/sanjay-rathee',
         'is_featured' => false
-    ]
+    ],
+    [
+        'id' => 13,
+        'name' => 'Bruce Knotts',
+        'title_role' => 'Patron and Senior Advisor',
+        'bio' => 'Chair of the NGO Committee on Disarmament, Peace and Security; former US Diplomat advocating nuclear abolition and UN multilateral cooperation.',
+        'image' => 'assets/images/people/bruce-knotts.png',
+        'linkedin' => 'https://www.linkedin.com/in/bruce-knotts',
+        'is_featured' => false
+    ],
 ];
 
 $DEFAULT_ADVISORS = [
@@ -173,56 +187,117 @@ $DEFAULT_ADVISORS = [
         'name' => 'Dr. Takahisa Karita',
         'title_role' => 'Advisor, Digital Commons & Platform Governance',
         'bio' => 'Co-founder of Unify Platform AG; pioneering decentralized digital architectures and collaborative platforms for multi-stakeholder governance.',
-        'linkedin' => 'https://www.linkedin.com/in/takahisa-karita'
+        'image' => 'assets/images/people/takahisa-karita.jpg',
+        'linkedin' => 'https://www.linkedin.com/in/takahisa-karita',
+        'entity' => 'Unify Platform AG'
     ],
     [
         'id' => 2,
-        'name' => 'Bruce Knotts',
-        'title_role' => 'Advisor, Disarmament & Multilateral Treaties',
-        'bio' => 'Chair of the NGO Committee on Disarmament, Peace and Security; former US Diplomat advocating nuclear abolition and UN multilateral cooperation.',
-        'linkedin' => 'https://www.linkedin.com/in/bruce-knotts'
+        'name' => 'Johann Hoschtialek',
+        'title_role' => 'Advisor, Global Governance Architecture',
+        'bio' => 'Leader of 195 in 365; expert in transboundary policy synchronization, intergovernmental convenings, and holistic statecraft.',
+        'image' => 'assets/images/partners/195-in-365.png',
+        'linkedin' => 'https://www.linkedin.com/in/johann-hoschtialek',
+        'entity' => '195 in 365'
     ],
     [
         'id' => 3,
-        'name' => 'Johann Hoschtialek',
-        'title_role' => 'Advisor, Global Governance Architecture',
-        'bio' => 'Leader of 195 in 265; expert in transboundary policy synchronization, intergovernmental convenings, and holistic statecraft.',
-        'linkedin' => 'https://www.linkedin.com/in/johann-hoschtialek'
-    ],
-    [
-        'id' => 4,
         'name' => 'Dr. Fatemah Khafagy',
         'title_role' => 'Advisor, Gender Justice & Human Rights',
         'bio' => 'Convenor of Arab Civil Society and Feminist Network; pioneer in Arab region women-led peace agreements and social justice movements.',
-        'linkedin' => 'https://www.linkedin.com/in/fatemah-khafagy'
+        'image' => 'assets/images/people/fatemah-khafagy.png',
+        'linkedin' => 'https://www.linkedin.com/in/fatemah-khafagy',
+        'entity' => 'Arab Civil Society and Feminist Network'
     ],
     [
-        'id' => 5,
+        'id' => 4,
         'name' => 'Achaleke Christian Leke',
         'title_role' => 'Advisor, Youth Peacebuilding & CVE',
         'bio' => 'Executive Director of Local Youth Corner Cameroon; international award-winning peacebuilder leading youth violent extremism mitigation.',
-        'linkedin' => 'https://www.linkedin.com/in/achaleke-christian-leke'
+        'image' => 'assets/images/partners/local-youth-corner.png',
+        'linkedin' => 'https://www.linkedin.com/in/achaleke-christian-leke',
+        'entity' => 'Local Youth Corner, Cameroon'
     ],
     [
-        'id' => 6,
+        'id' => 5,
         'name' => 'Vigil Kanethra',
         'title_role' => 'Advisor, Indigenous Wisdom & Ocean Architecture',
         'bio' => 'Royal Chera Dynasty custodian and founder of Vigil Floating City; linking ancient maritime heritage to floating regenerative settlements.',
-        'linkedin' => 'https://www.linkedin.com/in/vigil-kanethra'
+        'image' => 'assets/images/people/vigil-kanethra.png',
+        'linkedin' => 'https://www.linkedin.com/in/vigil-kanethra',
+        'entity' => 'Vigil Floating City'
     ],
     [
-        'id' => 7,
+        'id' => 6,
         'name' => 'Adriaan Kamp',
         'title_role' => 'Advisor, Energy Geopolitics & Transition',
         'bio' => 'Founder of Energy for One World; international energy strategist addressing energy security, affordability, and ecological balance.',
-        'linkedin' => 'https://www.linkedin.com/in/adriaan-kamp'
+        'image' => 'assets/images/people/adriaan-kamp.png',
+        'linkedin' => 'https://www.linkedin.com/in/adriaan-kamp',
+        'entity' => 'Energy for One World'
+    ],
+    [
+        'id' => 7,
+        'name' => 'Professor Robinah Nanyunja',
+        'title_role' => 'Advisor, African Ecological Policy & Enterprise',
+        'bio' => 'President of Pilot International; champion of Pan-African sustainable development, ecological forestry, and women-led circular enterprise.',
+        'image' => 'assets/images/people/robinah-nanyunja.png',
+        'linkedin' => 'https://www.linkedin.com/in/robinah-nanyunja',
+        'entity' => 'Pilot International'
     ],
     [
         'id' => 8,
-        'name' => 'Honourable Robinah Nanyunja',
-        'title_role' => 'Advisor, African Ecological Policy & Enterprise',
-        'bio' => 'President of Pilot International; champion of Pan-African sustainable development, ecological forestry, and women-led circular enterprise.',
-        'linkedin' => 'https://www.linkedin.com/in/robinah-nanyunja'
+        'name' => 'Gihan Atapattu',
+        'title_role' => 'Advisor, Climate Tech & Circular Economy',
+        'bio' => 'Founder of PLANet-ZERO; global growth leader advancing climate action by turning waste and emissions into profit, better products, and shared value across supply chains.',
+        'image' => 'assets/images/people/gihan-atapattu.jpg',
+        'linkedin' => 'https://www.linkedin.com/in/gihan-atapattu-9095a04',
+        'entity' => 'PLANet-ZERO'
+    ],
+    [
+        'id' => 9,
+        'name' => 'Alain D\'Hoore',
+        'title_role' => 'Advisor, Strategic Growth & Partnerships',
+        'bio' => 'Business director and commercial growth advisor connecting strategy, people, and partnerships to accelerate sustainable enterprise value.',
+        'image' => 'assets/images/people/alain-dhoore.png',
+        'linkedin' => 'https://www.linkedin.com/in/alain-dhoe',
+        'entity' => null
+    ],
+    [
+        'id' => 10,
+        'name' => 'Rukshan Perera',
+        'title_role' => 'Advisor, Culture, Arts & Global Diaspora Engagement',
+        'bio' => 'International composer, performer, and cultural ambassador connecting music, creativity, and diaspora networks to peace, unity, and sustainable development.',
+        'image' => 'assets/images/people/rukshan-perera.png',
+        'linkedin' => 'https://www.linkedin.com/in/rukshan-perera-b2963172',
+        'entity' => null
+    ],
+    [
+        'id' => 11,
+        'name' => 'Jehan Perinpanayagam',
+        'title_role' => 'Advisor, Digital Services & Enterprise Transformation',
+        'bio' => 'CEO of Infomate (John Keells Holdings); past Chairman of SLASSCOM; leader in outsourcing excellence, innovation, and Sri Lanka\'s ICT/BPM sector.',
+        'image' => 'assets/images/people/jehan-peripanayagam.png',
+        'linkedin' => 'https://www.linkedin.com/in/jehan-perinpanayagam-9ab21b50',
+        'entity' => 'Infomate'
+    ],
+    [
+        'id' => 12,
+        'name' => 'Pradeep Sapkota',
+        'title_role' => 'Advisor, Science, Technology & Research',
+        'bio' => 'Focal point for SUNWay Research and Innovation Center; advancing applied climate research, clean technologies, and circular economy implementation.',
+        'image' => 'assets/images/people/pradeep-sapkota.png',
+        'linkedin' => 'https://www.linkedin.com/in/pradeep-sapkota',
+        'entity' => 'SUNWay Research and Innovation Center'
+    ],
+    [
+        'id' => 13,
+        'name' => 'Bhuvan Bhatnagar',
+        'title_role' => 'Advisor, Sustainable Development & Humanitarian Cooperation',
+        'bio' => 'Advisor supporting peace-led sustainable development, humanitarian cooperation, and SDG-aligned institutional partnerships.',
+        'image' => 'assets/images/people/bhuvan-bhatnagar.png',
+        'linkedin' => 'https://www.linkedin.com/in/bhuvan-bhatnagar',
+        'entity' => null
     ]
 ];
 
@@ -231,16 +306,20 @@ $DEFAULT_ENTITY_PARTNERS = [
         'id' => 1,
         'name' => 'Unify Platform AG',
         'focal_point' => 'Dr. Takahisa Karita',
+        'focal_image' => 'assets/images/people/takahisa-karita.jpg',
         'category' => 'Technology & Platform Systems',
-        'logo' => 'assets/images/partners/IMG_0804.jpeg',
+        'logo' => 'assets/images/partners/unify-platform.png',
+        'linkedin' => 'https://www.linkedin.com/in/takahisa-karita',
         'description' => 'Decentralized platforms empowering ethical digital commons, knowledge exchange, and multi-stakeholder governance.'
     ],
     [
         'id' => 2,
         'name' => 'The Fund for Peace (FFP)',
-        'focal_point' => 'Paul Fraser Turner',
+        'focal_point' => 'Paul Turner',
+        'focal_image' => 'assets/images/people/paul-turner.png',
         'category' => 'Peace & Security Analytics',
         'logo' => 'assets/images/partners/IMG_0805.jpeg',
+        'linkedin' => 'https://www.linkedin.com/in/paul-turner-ffp',
         'description' => 'Leading non-profit dedicated to preventing violent conflict and promoting sustainable security; publishers of the Fragile States Index.'
     ],
     [
@@ -249,38 +328,45 @@ $DEFAULT_ENTITY_PARTNERS = [
         'focal_point' => 'Bruce Knotts',
         'category' => 'Disarmament & Multilateral Action',
         'logo' => 'assets/images/partners/IMG_0612.png',
+        'linkedin' => 'https://www.linkedin.com/in/bruce-knotts',
         'description' => 'Consultative body working within the UN system to advocate for arms control, nuclear abolition, and peace education.'
     ],
     [
         'id' => 4,
-        'name' => '195 in 265',
+        'name' => '195 in 365',
         'focal_point' => 'Johann Hoschtialek',
         'category' => 'Global Governance & Multilateralism',
-        'logo' => 'assets/images/partners/IMG_0926.jpeg',
-        'description' => 'Innovative international initiative connecting 195 sovereign nations across 265 operational domains for collaborative global action.'
+        'logo' => 'assets/images/partners/195-in-365.png',
+        'linkedin' => 'https://www.linkedin.com/in/johann-hoschtialek',
+        'description' => 'Innovative international initiative connecting 195 sovereign nations across 365 days of collaborative global action.'
     ],
     [
         'id' => 5,
         'name' => 'ESG Portfolio Management',
         'focal_point' => 'Christoph Klein',
         'category' => 'Regenerative Finance & Asset Stewardship',
-        'logo' => 'assets/images/partners/IMG_0664-1024x576.jpeg',
+        'logo' => 'assets/images/partners/esg-portfolio-management.png',
+        'linkedin' => 'https://www.linkedin.com/in/christoph-klein-esg',
         'description' => 'European boutique asset manager strictly aligning portfolios with planetary boundaries, SDG impact, and climate transition.'
     ],
     [
         'id' => 6,
         'name' => 'Arab Civil Society and Feminist Network',
         'focal_point' => 'Fatemah Khafagy',
+        'focal_image' => 'assets/images/people/fatemah-khafagy.png',
         'category' => 'Civil Society & Feminist Leadership',
-        'logo' => 'assets/images/partners/IMG_0663.jpeg',
+        'logo' => 'assets/images/partners/arab-feminist-network.png',
+        'linkedin' => 'https://www.linkedin.com/in/fatemah-khafagy',
         'description' => 'Coalition of grassroots Arab civil society bodies promoting human rights, gender equality, and sustainable community empowerment.'
     ],
     [
         'id' => 7,
         'name' => 'Center for Multilateral Leadership',
         'focal_point' => 'Thomas Wuchte',
+        'focal_image' => 'assets/images/people/thomas-wuchte.png',
         'category' => 'Diplomacy & Multilateral Capacity',
-        'logo' => 'assets/images/partners/IMG_0643-1.jpeg',
+        'logo' => 'assets/images/partners/center-multilateral-leadership.png',
+        'linkedin' => 'https://www.linkedin.com/in/thomas-wuchte',
         'description' => 'Promoting diplomatic leadership, conflict mediation capacity, and multilateral policy convergence in contested regions.'
     ],
     [
@@ -288,15 +374,18 @@ $DEFAULT_ENTITY_PARTNERS = [
         'name' => 'Local Youth Corner, Cameroon',
         'focal_point' => 'Achaleke Christian Leke',
         'category' => 'Youth Peacebuilding & Prevention',
-        'logo' => 'assets/images/partners/IMG_0638-1024x1024.png',
+        'logo' => 'assets/images/partners/local-youth-corner.png',
+        'linkedin' => 'https://www.linkedin.com/in/achaleke-christian-leke',
         'description' => 'National youth-led NGO building resilience against violent extremism and fostering sustainable livelihoods in Central Africa.'
     ],
     [
         'id' => 9,
         'name' => 'Women Are Change Agents',
         'focal_point' => 'Fatemah Khafagy',
+        'focal_image' => 'assets/images/people/fatemah-khafagy.png',
         'category' => 'Women Empowerment & Action',
         'logo' => 'assets/images/partners/IMG_0636.png',
+        'linkedin' => 'https://www.linkedin.com/in/fatemah-khafagy',
         'description' => 'Movement mobilizing women as active architects of community resilience, peace accords, and ecological defense.'
     ],
     [
@@ -304,7 +393,8 @@ $DEFAULT_ENTITY_PARTNERS = [
         'name' => 'All India Sustainable Development Council',
         'focal_point' => 'Lt. General Shokin Chauhan; Vigil Kanethra',
         'category' => 'Strategic Development & Security',
-        'logo' => 'assets/images/partners/IMG_1775-1024x315.png',
+        'logo' => 'assets/images/partners/aisdc.png',
+        'linkedin' => 'https://www.linkedin.com/in/lt-general-shokin-chauhan-pvsm-avsm-ysm-sm-vsm-phd-6a1b6964',
         'description' => 'Apex national dialogue body connecting military veterans, scientists, and policy experts on sustainable development and resilience.'
     ],
     [
@@ -312,31 +402,38 @@ $DEFAULT_ENTITY_PARTNERS = [
         'name' => 'Global Sustainable Development Council',
         'focal_point' => 'Lt. General Shokin Chauhan; Vigil Kanethra',
         'category' => 'Transnational Governance',
-        'logo' => 'assets/images/partners/IMG_0634.png',
+        'logo' => 'assets/images/partners/global-sustainable-council.png',
+        'linkedin' => 'https://www.linkedin.com/in/vigil-kanethra',
         'description' => 'International body advocating cross-border ecological corridors, transboundary water treaties, and regenerative cooperation.'
     ],
     [
         'id' => 12,
         'name' => 'Energy for One World',
         'focal_point' => 'Adriaan Kamp',
+        'focal_image' => 'assets/images/people/adriaan-kamp.png',
         'category' => 'Energy Transition & Geopolitics',
-        'logo' => 'assets/images/partners/IMG_0635.jpeg',
+        'logo' => 'assets/images/partners/energy-for-one-world.png',
+        'linkedin' => 'https://www.linkedin.com/in/adriaan-kamp',
         'description' => 'Global energy governance think tank addressing energy security, equity, and environmental regeneration simultaneously.'
     ],
     [
         'id' => 13,
         'name' => 'Royal Chera Dynasty and Family',
         'focal_point' => 'Vigil Kanethra',
+        'focal_image' => 'assets/images/people/vigil-kanethra.png',
         'category' => 'Indigenous Wisdom & Ancient Heritage',
-        'logo' => 'assets/images/partners/IMG_0609.webp',
+        'logo' => 'assets/images/partners/royal-chera.png',
+        'linkedin' => 'https://www.linkedin.com/in/vigil-kanethra',
         'description' => 'Custodian of millennia-old maritime wisdom, traditional forestry ethics, and indigenous restorative practices.'
     ],
     [
         'id' => 14,
         'name' => 'SUNWay Research and Innovation Center',
         'focal_point' => 'Pradeep Sapkota',
+        'focal_image' => 'assets/images/people/pradeep-sapkota.png',
         'category' => 'Science, Technology & Research',
         'logo' => 'assets/images/partners/IMG_1774.png',
+        'linkedin' => 'https://www.linkedin.com/in/pradeep-sapkota',
         'description' => 'Leading innovation hub dedicated to applied climate research, clean technologies, and circular economy implementation.'
     ],
     [
@@ -345,30 +442,37 @@ $DEFAULT_ENTITY_PARTNERS = [
         'focal_point' => 'Sanjay Rathee',
         'category' => 'Cosmic Commons & Orbital Governance',
         'logo' => 'assets/images/partners/IMG_0616.jpeg',
+        'linkedin' => 'https://www.linkedin.com/in/sanjay-rathee',
         'description' => 'International consortium stewarding outer space sustainability, orbital debris mitigation, and celestial environmental law.'
     ],
     [
         'id' => 16,
         'name' => 'Pilot International',
-        'focal_point' => 'Honourable Robinah Nanyunja',
+        'focal_point' => 'Professor Robinah Nanyunja',
+        'focal_image' => 'assets/images/people/robinah-nanyunja.png',
         'category' => 'Environmental Policy & African Ecology',
-        'logo' => 'assets/images/partners/IMG_0644.jpeg',
+        'logo' => 'assets/images/partners/pilot-international.png',
+        'linkedin' => 'https://www.linkedin.com/in/robinah-nanyunja',
         'description' => 'Pan-African environmental organization championing sustainable forestry, ecological stewardship, and international climate governance.'
     ],
     [
         'id' => 17,
         'name' => 'Women Entrepreneurship Forum Africa',
-        'focal_point' => 'Honourable Robinah Nanyunja',
+        'focal_point' => 'Professor Robinah Nanyunja',
+        'focal_image' => 'assets/images/people/robinah-nanyunja.png',
         'category' => 'Enterprise & Gender Equity',
-        'logo' => 'assets/images/partners/IMG_0628.jpeg',
+        'logo' => 'assets/images/partners/wefa.png',
+        'linkedin' => 'https://www.linkedin.com/in/robinah-nanyunja',
         'description' => 'Empowering women-led enterprises to scale sustainable agribusiness, renewable energy solutions, and equitable supply chains.'
     ],
     [
         'id' => 18,
         'name' => 'Youth Entrepreneurship Forum Africa',
-        'focal_point' => 'Honourable Robinah Nanyunja',
+        'focal_point' => 'Professor Robinah Nanyunja',
+        'focal_image' => 'assets/images/people/robinah-nanyunja.png',
         'category' => 'Youth Innovation & Green Jobs',
-        'logo' => 'assets/images/partners/IMG_0626.jpeg',
+        'logo' => 'assets/images/partners/yefa.png',
+        'linkedin' => 'https://www.linkedin.com/in/robinah-nanyunja',
         'description' => 'Equipping young African leaders with regenerative business skills, tech innovation labs, and circular entrepreneurship seed funding.'
     ],
     [
@@ -376,23 +480,28 @@ $DEFAULT_ENTITY_PARTNERS = [
         'name' => 'Munir Mezyed Foundation',
         'focal_point' => 'Munir Mezyed',
         'category' => 'Arts, Poetry & Human Culture',
-        'logo' => 'assets/images/partners/IMG_0625.jpeg',
+        'logo' => 'assets/images/partners/munir-mezyed-foundation.png',
+        'linkedin' => null,
         'description' => 'Fostering world peace, cultural empathy, and intercultural dialogue through poetry, translation, and literary diplomacy.'
     ],
     [
         'id' => 20,
         'name' => 'Vigil Floating City',
         'focal_point' => 'Vigil Kanethra',
+        'focal_image' => 'assets/images/people/vigil-kanethra.png',
         'category' => 'Regenerative Ocean Architecture',
-        'logo' => 'assets/images/partners/IMG_0625-1.jpeg',
+        'logo' => 'assets/images/partners/vigil-floating-city.png',
+        'linkedin' => 'https://www.linkedin.com/in/vigil-kanethra',
         'description' => 'Pioneering floating amphibious resilient settlements, ocean energy harvesting, and coastal climate adaptation.'
     ],
     [
         'id' => 21,
-        'name' => 'Vigil Cruisevoy',
+        'name' => 'Vigil Cruisevoy Limited',
         'focal_point' => 'Vigil Kanethra',
+        'focal_image' => 'assets/images/people/vigil-kanethra.png',
         'category' => 'Green Maritime & Blue Economy',
-        'logo' => 'assets/images/partners/IMG_0627.jpeg',
+        'logo' => 'assets/images/partners/vigil-cruisevoy.png',
+        'linkedin' => 'https://www.linkedin.com/in/vigil-kanethra',
         'description' => 'Transformative eco-maritime transport systems aligning marine logistics with zero emissions and biodiversity protection.'
     ],
     [
@@ -400,8 +509,18 @@ $DEFAULT_ENTITY_PARTNERS = [
         'name' => 'World Peace Board',
         'focal_point' => 'Lt. General Shokin Chauhan; Vigil Kanethra',
         'category' => 'Global Peace Architecture',
-        'logo' => 'assets/images/partners/IMG_0685-7-768x1024.jpeg',
+        'logo' => 'assets/images/partners/IMG_0634.png',
+        'linkedin' => 'https://www.linkedin.com/in/lt-general-shokin-chauhan-pvsm-avsm-ysm-sm-vsm-phd-6a1b6964',
         'description' => 'International initiative uniting defense leaders, peace researchers, and diplomats to advance peaceful resolution of systemic conflicts.'
+    ],
+    [
+        'id' => 23,
+        'name' => 'Odyssey International Festival',
+        'focal_point' => 'Munir Mezyed',
+        'category' => 'Arts, Culture & Peace Diplomacy',
+        'logo' => 'assets/images/partners/odyssey-international-festival.png',
+        'linkedin' => null,
+        'description' => 'International cultural festival advancing peace, dialogue, and shared humanity through arts and intercultural exchange.'
     ]
 ];
 

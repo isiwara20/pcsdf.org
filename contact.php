@@ -151,6 +151,87 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
         </div>
 
+        <!-- Partner With Us -->
+        <div id="partner-with-us" style="margin-bottom: 2.5rem;">
+            <div class="section-intro" style="border-bottom: 2px solid #E5E7EB; margin-bottom: 1.25rem; padding-bottom: 1rem;">
+                <span class="red-block-heading">Partner With Us</span>
+                <p class="supporting-fact-text" style="margin: 0.75rem 0 0; font-size: 0.95rem; line-height: 1.7;">
+                    Join our Board, Patrons, Advisors, and Entity Partners network. Explore current collaborators below, then send an inquiry to begin a partnership conversation.
+                </p>
+            </div>
+
+            <?php
+            $contact_board = getBoardMembers();
+            $contact_patrons = getPatrons();
+            $contact_advisors = getAdvisors();
+            $contact_partners = getEntityPartners();
+            ?>
+
+            <h3 style="font-size:1.05rem; font-family:var(--font-display); color:#000; margin:1.25rem 0 0.75rem;">Board of Directors</h3>
+            <div class="profile-grid" style="margin-bottom:1.75rem;">
+                <?php foreach ($contact_board as $m): ?>
+                    <div class="profile-card">
+                        <?php if (!empty($m['image'])): ?>
+                            <img class="profile-photo" src="<?= BASE_URL . '/' . ltrim($m['image'], '/') ?>" alt="<?= htmlspecialchars($m['name']) ?>" loading="lazy">
+                        <?php endif; ?>
+                        <h3 class="profile-name"><?= htmlspecialchars($m['name']) ?></h3>
+                        <div class="profile-role"><?= htmlspecialchars($m['role']) ?></div>
+                        <div class="profile-actions">
+                            <?php if (!empty($m['linkedin'])): ?>
+                                <a href="<?= htmlspecialchars($m['linkedin']) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">LinkedIn &nearr;</a>
+                            <?php endif; ?>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+
+            <h3 style="font-size:1.05rem; font-family:var(--font-display); color:#000; margin:1.25rem 0 0.75rem;">Patrons &amp; Advisors</h3>
+            <div class="profile-grid" style="margin-bottom:1.75rem;">
+                <?php foreach (array_merge($contact_patrons, $contact_advisors) as $p): ?>
+                    <div class="profile-card">
+                        <?php
+                        $img = $p['image'] ?? '';
+                        if ($img):
+                        ?>
+                            <img class="profile-photo" src="<?= BASE_URL . '/' . ltrim($img, '/') ?>" alt="<?= htmlspecialchars($p['name']) ?>" loading="lazy" style="<?= (strpos($img, 'partners/') !== false) ? 'object-fit:contain;background:#fff;padding:4px;' : '' ?>">
+                        <?php endif; ?>
+                        <h3 class="profile-name"><?= htmlspecialchars($p['name']) ?></h3>
+                        <div class="profile-role"><?= htmlspecialchars($p['title_role'] ?? '') ?></div>
+                        <div class="profile-actions">
+                            <?php if (!empty($p['linkedin'])): ?>
+                                <a href="<?= htmlspecialchars($p['linkedin']) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">LinkedIn &nearr;</a>
+                            <?php endif; ?>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+
+            <h3 style="font-size:1.05rem; font-family:var(--font-display); color:#000; margin:1.25rem 0 0.75rem;">Entity Partners</h3>
+            <div class="partner-grid" style="margin-bottom:1.75rem;">
+                <?php foreach ($contact_partners as $ent): ?>
+                    <div class="partner-card">
+                        <div class="partner-logo-frame">
+                            <?php if (!empty($ent['logo']) && is_file(__DIR__ . '/' . ltrim($ent['logo'], '/'))): ?>
+                                <img class="partner-logo-img" src="<?= BASE_URL . '/' . ltrim($ent['logo'], '/') ?>" alt="<?= htmlspecialchars($ent['name']) ?> logo" loading="lazy">
+                            <?php endif; ?>
+                        </div>
+                        <h3 class="partner-name"><?= htmlspecialchars($ent['name']) ?></h3>
+                        <div class="partner-category"><?= htmlspecialchars($ent['category'] ?? '') ?></div>
+                        <div class="focal-point-box">
+                            <div class="focal-point-label">Focal Point</div>
+                            <div class="focal-point-name"><?= htmlspecialchars($ent['focal_point'] ?? '') ?></div>
+                        </div>
+                        <div class="profile-actions">
+                            <?php if (!empty($ent['linkedin'])): ?>
+                                <a href="<?= htmlspecialchars($ent['linkedin']) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">LinkedIn &nearr;</a>
+                            <?php endif; ?>
+                            <a href="<?= BASE_URL ?>/contact.php?partner=<?= urlencode($ent['name']) ?>" class="profile-secondary-link">Inquire &rarr;</a>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        </div>
+
         <!-- Working Inquiry Form -->
         <div style="background: #FAFAFA; border: 1px solid #E5E7EB; border-radius: 2px; padding: 2rem;">
             <div style="margin-bottom: 1.25rem;">

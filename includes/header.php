@@ -35,10 +35,10 @@ if (!isset($page_title)) {
     <meta property="og:type" content="website">
     <meta property="og:image" content="<?= BASE_URL ?>/assets/images/pcsdf-logo.jpg">
 
-    <!-- Modern Typography: Plus Jakarta Sans & Space Grotesk -->
+    <!-- Typography matched to pcsdf.org: Roboto & Roboto Slab -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Slab:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/style.css?v=<?= filemtime(__DIR__ . '/../assets/css/style.css') ?>">
@@ -66,7 +66,7 @@ if (!isset($page_title)) {
                 <div class="nav-dropdown">
                     <a href="<?= BASE_URL ?>/about.php" class="nav-link <?= ($current_page == 'about.php') ? 'active' : '' ?>">About Us</a>
                     <div class="nav-dropdown-menu" aria-label="About Us sections">
-                        <a href="<?= BASE_URL ?>/about.php#incorporation">Incorporation’s</a>
+                        <a href="<?= BASE_URL ?>/about.php#incorporation">Incorporation</a>
                         <a href="<?= BASE_URL ?>/about.php#vision">Vision</a>
                         <a href="<?= BASE_URL ?>/about.php#mission">Mission and Core Objectives</a>
                         <a href="<?= BASE_URL ?>/about.php#patrons">Patrons</a>
@@ -111,7 +111,7 @@ if (!isset($page_title)) {
     <div class="mobile-nav-drawer" id="mobileNavDrawer">
         <a href="<?= BASE_URL ?>/index.php" class="nav-link <?= ($current_page == 'index.php') ? 'active' : '' ?>">Home</a>
         <a href="<?= BASE_URL ?>/about.php" class="nav-link <?= ($current_page == 'about.php') ? 'active' : '' ?>">About Us</a>
-        <a href="<?= BASE_URL ?>/about.php#incorporation" class="nav-link nav-sublink">Incorporation’s</a>
+        <a href="<?= BASE_URL ?>/about.php#incorporation" class="nav-link nav-sublink">Incorporation</a>
         <a href="<?= BASE_URL ?>/about.php#vision" class="nav-link nav-sublink">Vision</a>
         <a href="<?= BASE_URL ?>/about.php#mission" class="nav-link nav-sublink">Mission and Core Objectives</a>
         <a href="<?= BASE_URL ?>/about.php#patrons" class="nav-link nav-sublink">Patrons</a>
