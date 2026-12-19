@@ -68,7 +68,7 @@ if (!isset($page_title)) {
                     <div class="nav-dropdown-menu" aria-label="About Us sections">
                         <a href="<?= BASE_URL ?>/about.php#incorporation">Incorporation</a>
                         <a href="<?= BASE_URL ?>/about.php#vision">Vision</a>
-                        <a href="<?= BASE_URL ?>/about.php#mission">Mission and Core Objectives</a>
+                        <a href="<?= BASE_URL ?>/about.php#mission">Mission</a>
                         <a href="<?= BASE_URL ?>/about.php#patrons">Patrons</a>
                         <a href="<?= BASE_URL ?>/about.php#board">Board Members</a>
                         <a href="<?= BASE_URL ?>/about.php#advisors">Advisors</a>

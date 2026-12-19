@@ -10,18 +10,9 @@ $DEFAULT_BOARD = [
         'name' => 'Chaitri (Chai) N. Hapugalle',
         'role' => 'Founder & Board Director',
         'bio' => 'Architect of the PFICF-RSSDF framework. Leading the planetary, intergenerational stewardship agenda linking local communities, human rights, and the global and cosmic commons.',
-        'image' => '',
+        'image' => 'assets/images/people/chaitri-hapugalle.jpg',
         'linkedin' => 'https://www.linkedin.com/in/chaitri-hapugalle',
         'website' => 'https://pcsdf.org'
-    ],
-    [
-        'id' => 2,
-        'name' => 'Dr. Nandasiri Jasenthuliyana',
-        'role' => 'Board Member',
-        'bio' => 'Distinguished authority on international space law and outer space policy; longstanding United Nations leadership on the peaceful uses of outer space.',
-        'image' => 'assets/images/people/nandasiri-jasenthuliyana.png',
-        'linkedin' => 'https://www.linkedin.com/in/nandasiri-jasentuliyana',
-        'website' => null
     ],
     [
         'id' => 3,
@@ -62,6 +53,15 @@ $DEFAULT_BOARD = [
 ];
 
 $DEFAULT_PATRONS = [
+    [
+        'id' => 13,
+        'name' => 'Dr. Nandasiri Jasenthuliyana',
+        'title_role' => 'Patron and Senior Advisor',
+        'bio' => 'Distinguished authority on international space law and outer space policy; longstanding United Nations leadership on the peaceful uses of outer space.',
+        'image' => 'assets/images/people/nandasiri-jasenthuliyana.png',
+        'linkedin' => 'https://www.linkedin.com/in/nandasiri-jasentuliyana',
+        'is_featured' => false
+    ],
     [
         'id' => 1,
         'name' => 'Dr. Otaviano Canuto',

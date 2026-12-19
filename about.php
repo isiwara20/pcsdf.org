@@ -56,14 +56,14 @@ function pcsdf_person_card(array $person, string $role_key = 'role'): void {
 <section class="section" style="padding: 2.75rem 0 1.5rem 0; background: #FFFFFF;">
     <div class="container">
         <h1 style="font-size: 2.15rem; font-weight: 800; color: #000000; font-family: var(--font-display); line-height: 1.25; margin-bottom: 0.85rem;">
-            Latest About Us, Incorporation, Vision, Mission and Core Objectives, Patrons, Board Members, Advisors, and Entity Partners
+            Latest About Us, Incorporation, Vision, Mission, Patrons, Board Members, Advisors, and Entity Partners
         </h1>
     </div>
 </section>
 
 <section class="section" id="incorporation" style="padding: 1.5rem 0 2rem 0; background: #FFFFFF; border-top: 1px solid #E5E7EB;">
     <div class="container">
-        <h2 style="color:#000000; font-size:1.6rem; font-family: var(--font-display);">Incorporation</h2>
+        <span class="red-block-heading">Incorporation</span>
         <p style="color:#000000; max-width:900px; line-height:1.7;">The Peace-Led Climate-Friendly Sustainable Development Forum (PCSDF) is registered in Singapore as a Company Limited by Guarantee, incorporated on 24 December 2021.</p>
         <p style="color:#000000; max-width:900px; line-height:1.7;">The Forum was established as a global platform and digital hub to foster dialogue, knowledge exchange, partnerships, and charitable initiatives advancing sustainable development and the United Nations Sustainable Development Goals (SDGs), alongside other international cooperation frameworks.</p>
         <p style="color:#000000; max-width:900px; line-height:1.7;">From the beginning, PCSDF has brought together policymakers, researchers, civil society organizations, faith communities, Indigenous leaders, private sector actors, youth, and citizens committed to strengthening cooperation for sustainable and peaceful futures.</p>
@@ -74,7 +74,7 @@ function pcsdf_person_card(array $person, string $role_key = 'role'): void {
     <div class="container">
         <div class="grid-2col" style="gap: 1.75rem;">
             <div class="shaded-box" id="vision">
-                <span class="red-block-heading">Our Vision</span>
+                <span class="red-block-heading">Vision</span>
                 <p class="supporting-fact-text" style="margin-top: 0.85rem;">
                     Peace-led stewardship that fosters the flourishing and regeneration of interconnected systems &mdash; human and non-human &mdash; across societies, ecosystems, planetary boundaries, the shared global commons, and outer space as part of our broader cosmic commons.
                 </p>
@@ -83,7 +83,7 @@ function pcsdf_person_card(array $person, string $role_key = 'role'): void {
                 </p>
             </div>
             <div class="shaded-box" id="mission">
-                <span class="red-block-heading">Mission and Core Objectives</span>
+                <span class="red-block-heading">Mission</span>
                 <p class="supporting-fact-text" style="margin-top: 0.85rem;">
                     The Peace-Led Climate-Friendly Sustainable Development Forum advances peace-led, faith- and Indigenous-inspired, climate-friendly, and regenerative approaches to sustainability and governance in response to the interconnected challenges of the global polycrisis.
                 </p>
