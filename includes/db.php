@@ -113,18 +113,7 @@ function getAdvisors(): array {
 }
 
 function getPoems(): array {
-    $pdo = Database::connect();
-    if ($pdo) {
-        try {
-            $stmt = $pdo->query("SELECT * FROM poems ORDER BY id ASC");
-            $rows = $stmt->fetchAll();
-            if (!empty($rows)) {
-                return $rows;
-            }
-        } catch (Exception $e) {
-            // fallback
-        }
-    }
+    // Canonical poems list sourced from https://pcsdf.org/?page_id=1721
     return [
         [
             'title' => 'Anthem of the Poor',
@@ -222,6 +211,235 @@ Let our love be green enough
 to heal what was broken.
 Let our love be blue enough
 to hold all life as one."
+        ],
+        [
+            'title' => 'Where Peace Is Needed Most',
+            'author' => 'Chaitri (Chai) Hapugalle in creative collaboration with ChatGPT',
+            'dedication' => '',
+            'content' => "In Africa,
+where the Sahel thirsts beneath a hotter sun,
+where Sudan weeps,
+where the Horn endures drought and hunger,
+peace is needed like rain.
+
+In the Middle East,
+where Gaza grieves,
+where Syria remembers ruins,
+where Yemen waits for quiet mornings,
+peace is needed like bread.
+
+In Europe,
+where Ukraine stands through winter and fire,
+where families dream of return,
+peace is needed like home.
+
+In Asia,
+where Afghanistan seeks steady ground,
+where Myanmar longs for calm,
+where Sri Lanka still heals old wounds,
+peace is needed like healing hands.
+
+In South Asia,
+where floods and heat test the poor,
+where rivers cross borders more wisely than politics,
+peace is needed like shared water.
+
+In Latin America,
+where forests burn and communities fear violence,
+where migration follows hardship,
+peace is needed like roots.
+
+In the Caribbean,
+where storms grow stronger each season,
+where islands rise with courage,
+peace is needed like safe harbour.
+
+In the Pacific,
+where oceans climb shorelines,
+where nations guard ancestral sands,
+peace is needed like memory.
+
+In the Arctic,
+where ancient ice becomes warning,
+peace is needed like wisdom between powers that compete.
+
+Everywhere—
+where conflict meets drought,
+where hunger meets injustice,
+where fear meets the future—
+peace is needed most.
+
+Not the peace of silence,
+but the peace of fairness.
+Not the peace of surrender,
+but the peace of dignity.
+Not the peace of forgetting,
+but the peace that heals.
+
+Let Africa know renewal.
+Let Asia know harmony.
+Let Europe know security.
+Let the Middle East know mercy.
+Let the Americas know justice.
+Let islands know protection.
+Let all people know hope.
+
+For when peace takes root,
+rivers run clearer,
+fields grow greener,
+children sleep deeper,
+and the Earth itself breathes easier again."
+        ],
+        [
+            'title' => 'From Ashes to Dust',
+            'author' => 'Chaitri (Chai) Hapugalle in creative collaboration with ChatGPT',
+            'dedication' => '',
+            'content' => "She runs—
+from ashes to dust,
+from smoke to silence,
+from the home that held her laughter
+to roads that do not know her name.
+
+A child in one arm,
+another hand clinging to her dress,
+she carries more than bodies—
+she carries photographs,
+half-remembered lullabies,
+the last warmth of a vanished room.
+
+Behind her, walls fall inward.
+Windows stare empty.
+The street where neighbours once greeted dawn
+is now a trail of broken stone.
+
+She does not stop.
+Because mothers know
+that love can outrun fear
+even when feet bleed.
+
+The child runs too—
+small legs through rubble,
+eyes too young for such horizons,
+breathing the dust of questions
+no child should ever ask.
+Where is my bed?
+Where is my school?
+Where is the tree that knew my swing?
+Where is tomorrow?
+
+And still they run.
+Past shadows,
+past hunger,
+past the places where names were lost.
+
+Yet even in flight, she turns once—
+not to mourn the house,
+but to remember who she was there:
+a mother cooking,
+a woman singing,
+a keeper of ordinary joys.
+
+War burns cities quickly.
+But it cannot burn the stubborn ember of love.
+
+So from ashes to dust,
+through grief to grace,
+through terror to trembling hope,
+she runs carrying the future.
+And the child beside her,
+though covered in ruin,
+still notices a bird in the sky.
+
+O world, learn from them.
+The strongest among us
+are not always those with armies,
+but those who cross devastation
+with children in their arms
+and kindness unextinguished in their hearts.
+
+May roads become homecomings.
+May dust become gardens.
+May ashes become memory only.
+May every fleeing mother rest.
+May every running child arrive."
+        ],
+        [
+            'title' => 'When the Earth Asks Us to Remember',
+            'author' => 'Chaitri (Chai) Hapugalle in creative collaboration with ChatGPT',
+            'dedication' => '',
+            'content' => "The Earth is warming, and the rivers know it first.
+
+They arrive too fierce, or not at all.
+They flood the doorstep, or leave the well empty.
+
+The forests whisper it through fallen leaves.
+The oceans carry it through rising tides.
+The wind repeats it through restless nights.
+
+And where the land grows fragile,
+conflict often follows—
+for water, for bread, for safety, for the right to remain.
+
+A dry field can become hunger.
+Hunger can become anger.
+Anger can become fire.
+
+So the storms of climate
+and the storms of violence
+sometimes meet over the same weary people.
+
+Yet this is not the end of the story.
+
+For older wisdom still walks among us.
+
+The elder who thanks the sunrise.
+The farmer who knows the moon’s patience.
+The healer who listens to roots and rain.
+The grandmother who saves seed as if saving memory itself.
+
+Indigenous paths remember what modern haste forgot:
+that land is not a possession, but a relative.
+Water is not a commodity, but life.
+The forest is not empty space, but a library of breath.
+
+Faith remembers too.
+
+The temple bell,
+the church candle,
+the mosque call,
+the synagogue prayer,
+the sacred fire,
+the silent meditation—
+all saying in different languages:
+care for one another,
+care for creation,
+care for what comes after you.
+
+Regeneration begins there.
+
+When rivers are cleaned and enemies speak.
+When trees are planted and girls return to school.
+When farmers restore soil and leaders restore trust.
+When cities cool with shade and hearts cool with mercy.
+
+Let deserts bloom with innovation.
+Let coastlines rise with resilience.
+Let conflict zones rise with justice.
+Let ancient wisdom sit beside science at one shared table.
+
+We do not need to choose
+between progress and planet,
+between tradition and tomorrow,
+between faith and reason.
+
+We need only remember
+that survival without compassion is too small a future.
+
+So let us become restorers—
+of climate, of communities, of truth, of peace.
+
+Until the Earth, long burdened, breathes easier again—
+and humanity learns to belong to it wisely."
         ],
         [
             'title' => 'Who Speaks For Tomorrow?',

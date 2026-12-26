@@ -384,7 +384,7 @@ $DEFAULT_ENTITY_PARTNERS = [
         'focal_point' => 'Fatemah Khafagy',
         'focal_image' => 'assets/images/people/fatemah-khafagy.png',
         'category' => 'Women Empowerment & Action',
-        'logo' => 'assets/images/partners/IMG_0636.png',
+        'logo' => '',
         'linkedin' => 'https://www.linkedin.com/in/fatemah-khafagy',
         'description' => 'Movement mobilizing women as active architects of community resilience, peace accords, and ecological defense.'
     ],
@@ -432,7 +432,7 @@ $DEFAULT_ENTITY_PARTNERS = [
         'focal_point' => 'Pradeep Sapkota',
         'focal_image' => 'assets/images/people/pradeep-sapkota.png',
         'category' => 'Science, Technology & Research',
-        'logo' => 'assets/images/partners/IMG_1774.png',
+        'logo' => 'assets/images/partners/IMG_0616.jpeg',
         'linkedin' => 'https://www.linkedin.com/in/pradeep-sapkota',
         'description' => 'Leading innovation hub dedicated to applied climate research, clean technologies, and circular economy implementation.'
     ],
@@ -440,8 +440,9 @@ $DEFAULT_ENTITY_PARTNERS = [
         'id' => 15,
         'name' => 'Space Development Nexus (SDNx)',
         'focal_point' => 'Sanjay Rathee',
+        'focal_image' => 'assets/images/people/sanjay-rathee.png',
         'category' => 'Cosmic Commons & Orbital Governance',
-        'logo' => 'assets/images/partners/IMG_0616.jpeg',
+        'logo' => '',
         'linkedin' => 'https://www.linkedin.com/in/sanjay-rathee',
         'description' => 'International consortium stewarding outer space sustainability, orbital debris mitigation, and celestial environmental law.'
     ],
@@ -509,7 +510,7 @@ $DEFAULT_ENTITY_PARTNERS = [
         'name' => 'World Peace Board',
         'focal_point' => 'Lt. General Shokin Chauhan; Vigil Kanethra',
         'category' => 'Global Peace Architecture',
-        'logo' => 'assets/images/partners/IMG_0634.png',
+        'logo' => '',
         'linkedin' => 'https://www.linkedin.com/in/lt-general-shokin-chauhan-pvsm-avsm-ysm-sm-vsm-phd-6a1b6964',
         'description' => 'International initiative uniting defense leaders, peace researchers, and diplomats to advance peaceful resolution of systemic conflicts.'
     ],

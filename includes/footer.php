@@ -49,12 +49,7 @@ require_once __DIR__ . '/config.php';
 
             <!-- Contact & Registration (Direct from pcsdf.org) -->
             <div>
-                <h4 class="footer-heading">Contact &amp; Registration</h4>
-                <p style="font-size: 0.8rem; color: #111827; line-height: 1.5; margin-bottom: 0.65rem;">
-                    <?php foreach (CONTACT_ADDRESS_LINES as $line): ?>
-                        <?= htmlspecialchars($line) ?><br>
-                    <?php endforeach; ?>
-                </p>
+                <h4 class="footer-heading">Contact</h4>
                 <p style="font-size: 0.8rem; color: #374151; margin-bottom: 0.35rem;">
                     <strong>Direct Email Inquiries:</strong><br>
                     <a href="mailto:chapugalle@pcsdf.org" style="color: #B91C1C; font-weight: 600;">chapugalle@pcsdf.org</a><br>
